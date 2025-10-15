@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* .box:first-child{
+            background-color: red;
+        } */
+       /* .box::first-line {
+        color: rgb(0, 119, 255);
+      }
+      .box::first-letter{
+        color:magenta;
+      }  */
+      /* .boxes *{
+        color:brown;
+        border: 2px solid black;
+        margin: 5px;
+        padding: 5px;
+      } */
+      /* [data-color="primary"]{
+              margin-top: 25px;
+      } */
+       /* .box:nth-last-child(odd){
+        background-color:red
+       } */
+       .boxes::before{
+        content:"hii i'm is ashish a sigma web follower which is good for beginer to understand ";
+        color:red;
+       }
+       ::selection{
+        color:aqua;
+        background-color:black
+       }
+    </style>
+  </head>
+  <body>
+    <div class="boxes">
+      <div data-color="primary" class="box">
+        hii this is box which contain random text
+      </div>
+      <div class="box2">hey this is more selectors</div>
+      <div class="box">hey this is more selectors</div>
+      <div class="box">hey this is more selectors</div>
+    </div>
+  </body>
+</html>

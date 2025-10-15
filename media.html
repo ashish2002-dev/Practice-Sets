@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css media quires</title>
+    <style>
+        body{
+            background-color: red;
+            color:yellow;
+        }
+        .container{
+            display: flex;
+            
+        }
+        .box{
+            height: 200px;
+            width:200px;
+            border:2px solid black;
+            margin: 5px;
+        }
+
+        @media only screen and (max-width:300px) {
+            body{
+
+                background-color: blue;
+                color:white;    
+            }
+            .container{
+                flex-direction:column ;
+
+            }
+                   }
+                   @media screen and (orientation: portrait){
+                    .container{
+                        border:2px solid magenta;
+                    }
+                   }
+    </style>
+</head>
+<body>
+     <div class="container">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+     </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>multi color nav bar</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        --color: white;
+        --bgcolor: rgb(34, 61, 239);
+        --secbgcolor: blueviolet;
+        --defmargin: 50px;
+        --defhover: rgb(212, 213, 98);
+        --border: 2px solid rgb(21, 247, 9);
+      }
+      .container {
+        height: 100px;
+        background-color: var(--bgcolor);
+        color: var(--color);
+        display: flex;
+        align-items: center;
+      }
+      .nav-button {
+        display: flex;
+      }
+
+      li {
+        width: 80px;
+        height: 50px;
+        font-size: 1.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        margin: var(--defmargin);
+      }
+      li:hover {
+        color: red;
+        background-color: var(--defhover);
+        border: var(--border);
+        border-radius: 10px;
+        transform: scale(1.2);
+      }
+      .description {
+        font-size: 1.5rem;
+        background-color: bisque;
+        font-family: Georgia, "Times New Roman", Times, serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <ul class="nav-button">
+        <li>home</li>
+        <li>about</li>
+        <li>contact</li>
+      </ul>
+    </div>
+    <div class="description">
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nostrum quam
+      quisquam dolor repellendus blanditiis harum recusandae facere et dolore
+      aliquam accusantium nobis, dignissimos nisi sint eum incidunt vitae a
+      odio.
+    </div>
+  </body>
+</html>

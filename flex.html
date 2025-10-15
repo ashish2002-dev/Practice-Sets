@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css flex box</title>
+    <style>
+      *{
+        margin: 0;
+        padding: 0;
+       }
+       .container{
+        height:500px;
+        width:90vw;
+        border :2px solid red;
+        display: flex;
+        align-items: center;
+        align-content: center;
+
+        /* flex-wrap: wrap; */
+          flex-flow: row wrap; 
+     
+      
+       }
+/* .order{
+    order: 1;
+}
+.div{
+    order:-1;
+} */
+       .box{
+        height: 50px;
+        width:50px;
+            background-color: rgb(130, 230, 102);
+        border: 2px solid ;
+        margin: 10px;
+       }
+      
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+        <div class="box">6</div>
+        <div class="box">6</div>
+        <div class="box">6</div>
+        <div class="box">6</div>
+        <div class="box">6</div>
+        <div class="box">7</div>
+       
+       
+    </div>
+</body>
+</html>
